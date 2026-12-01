@@ -1,6 +1,6 @@
 cask "termstead" do
-  version "0.12.0"
-  sha256 "0a20a121e3f09362d65aec62f765f0bcc1a7c009c7d4aba14d01213612543712"
+  version "0.13.0"
+  sha256 "41e2c5b2b6c88950f040957551edc7cf452a26470e62ee5faeef35fba8c2202c"
 
   url "https://github.com/pkhorenyan/termstead/releases/download/v#{version}/Termstead.dmg"
   name "Termstead"
